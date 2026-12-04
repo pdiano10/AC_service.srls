@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Pagina non trovata - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Pagina non trovata</h1>
+    <p>La pagina che stai cercando non esiste oppure è stata spostata.</p>
+
+    <a href="{{ url_for('home') }}" class="btn btn-light">
+      Torna alla home
+    </a>
+  </div>
+</section>
+
+{% endblock %}

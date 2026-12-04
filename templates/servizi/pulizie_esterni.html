@@ -1,0 +1,139 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Pulizie esterne a Roma - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Pulizie esterne</h1>
+    <p>
+      Pulizia di facciate, rimozione graffiti, pulizia di marciapiedi,
+      ingressi, cortili e aree esterne.
+    </p>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+
+    <h2>Pulizia facciate e rimozione graffiti</h2>
+
+    <p>
+      Il servizio riguarda la pulizia delle facciate e delle superfici
+      esterne. Le modalità dell’intervento vengono concordate in base
+      al materiale, allo sporco presente e alle caratteristiche
+      dell’area da trattare.
+    </p>
+
+    <h2>Facciata 1: prima e dopo</h2>
+
+    <figure>
+      <h3>Prima dell’intervento</h3>
+
+      <img
+        src="{{ url_for('static', filename='img/facciata_graffito1.png') }}"
+        alt="Prima dell’intervento sulla facciata 1"
+        class="detail-image"
+        style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+      >
+    </figure>
+
+    <figure>
+      <h3>Dopo l’intervento</h3>
+
+      <img
+        src="{{ url_for('static', filename='img/facciata_graffito_pulito1.png') }}"
+        alt="Dopo l’intervento sulla facciata 1"
+        class="detail-image"
+        style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+      >
+    </figure>
+
+    <h2>Facciata 2: prima e dopo</h2>
+
+    <figure>
+      <h3>Prima dell’intervento</h3>
+
+      <img
+        src="{{ url_for('static', filename='img/facciata_graffito2.png') }}"
+        alt="Prima dell’intervento sulla facciata 2"
+        class="detail-image"
+        style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+      >
+    </figure>
+
+    <figure>
+      <h3>Dopo l’intervento</h3>
+
+      <img
+        src="{{ url_for('static', filename='img/facciata_graffito_pulito2.png') }}"
+        alt="Dopo l’intervento sulla facciata 2"
+        class="detail-image"
+        style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+      >
+    </figure>
+
+    <h2>Facciata 3: prima e dopo</h2>
+
+    <figure>
+      <h3>Prima dell’intervento</h3>
+
+      <img
+        src="{{ url_for('static', filename='img/facciata_graffito3.png') }}"
+        alt="Prima dell’intervento sulla facciata 3"
+        class="detail-image"
+        style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+      >
+    </figure>
+
+    <figure>
+      <h3>Dopo l’intervento</h3>
+
+      <img
+        src="{{ url_for('static', filename='img/facciata_graffito_pulito3.png') }}"
+        alt="Dopo l’intervento sulla facciata 3"
+        class="detail-image"
+        style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+      >
+    </figure>
+
+    <h2>Pulizia marciapiedi e aree esterne</h2>
+
+    <p>
+      Il servizio comprende la pulizia di marciapiedi, ingressi,
+      cortili e passaggi esterni. L’intervento viene organizzato
+      in base alla pavimentazione, alle dimensioni dell’area
+      e alle esigenze del cliente.
+    </p>
+
+    <img
+      src="{{ url_for('static', filename='img/pulizia_marciapiede.png') }}"
+      alt="Intervento di pulizia di un marciapiede"
+      class="detail-image"
+      style="display: block; width: 100%; height: auto; margin-bottom: 30px;"
+    >
+
+    <h2>Aree di intervento</h2>
+
+    <ul class="service-list">
+      <li>Facciate e superfici esterne</li>
+      <li>Marciapiedi e passaggi pedonali</li>
+      <li>Ingressi condominiali</li>
+      <li>Cortili e spazi comuni esterni</li>
+      <li>Aree antistanti negozi e attività</li>
+    </ul>
+
+    <h2>Informazioni sul servizio</h2>
+
+    <p>
+      Per descrivere l’intervento di cui hai bisogno puoi utilizzare
+      il modulo nella pagina Contatti.
+    </p>
+
+  </div>
+</section>
+
+{% endblock %}

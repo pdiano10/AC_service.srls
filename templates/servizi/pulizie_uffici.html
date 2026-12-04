@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Pulizie uffici a Roma - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Pulizie uffici</h1>
+    <p>
+      Pulizia ordinaria e straordinaria per uffici, studi professionali e
+      attività commerciali.
+    </p>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+
+    <img
+      src="{{ url_for('static', filename='img/pulizie_uffici.png') }}"
+      alt="Pulizie uffici"
+      class="detail-image"
+    >
+
+    <h2>Il servizio</h2>
+    <p>
+      Ci occupiamo della pulizia di uffici, studi, negozi e attività
+      commerciali, garantendo ambienti ordinati, igienici e accoglienti.
+    </p>
+
+    <h2>Cosa comprende</h2>
+    <ul class="service-list">
+      <li>Pulizia di scrivanie e superfici</li>
+      <li>Pulizia pavimenti e vetri</li>
+      <li>Sanificazione ambienti</li>
+      <li>Pulizia di bagni e zone comuni</li>
+    </ul>
+
+  </div>
+</section>
+
+{% endblock %}

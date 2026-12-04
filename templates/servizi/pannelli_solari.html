@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Pulizia pannelli solari a Roma - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Pulizia pannelli solari</h1>
+    <p>
+      Un servizio professionale per mantenere i tuoi pannelli fotovoltaici
+      puliti, efficienti e produttivi nel tempo.
+    </p>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+
+    <img
+      src="{{ url_for('static', filename='img/pannelli_solari.png') }}"
+      alt="Pulizia pannelli solari"
+      class="detail-image"
+    >
+
+    <h2>Perché pulire i pannelli solari</h2>
+    <p>
+      Polvere, foglie, escrementi di uccelli, smog e residui atmosferici
+      possono ridurre la quantità di luce che raggiunge i pannelli. Una
+      superficie sporca può quindi ridurre la produzione di energia
+      dell’impianto.
+    </p>
+
+    <h2>Come interveniamo</h2>
+    <ul class="service-list">
+      <li>Ispezione iniziale dello stato dei pannelli</li>
+      <li>Pulizia con acqua demineralizzata</li>
+      <li>Rimozione di polvere, sporco e residui</li>
+      <li>Utilizzo di attrezzature adatte alle superfici</li>
+      <li>Controllo finale dell’intervento</li>
+    </ul>
+
+  </div>
+</section>
+
+{% endblock %}

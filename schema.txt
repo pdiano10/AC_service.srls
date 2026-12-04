@@ -1,0 +1,28 @@
+ACservice/
+├── app.py
+├── requirements.txt
+├── .env
+├── .gitignore
+├── database/
+│   └── database.db
+├── static/
+│   ├── css/
+│   ├── js/
+│   └── img/
+└── templates/
+    ├── base.html
+    ├── index.html
+    ├── servizi.html
+    ├── chi_siamo.html
+    ├── contatti.html
+    ├── lavora_con_noi.html
+    ├── grazie.html
+    └── servizi/
+        ├── pulizie_condomini.html
+        ├── pulizie_uffici.html
+        ├── pulizie_esterni.html
+        ├── pulizie_interni.html
+        ├── pannelli_solari.html
+        ├── vetrate.html
+        ├── sanificazioni.html
+        └── bnb_case_vacanze.html

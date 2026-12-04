@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <title>{% block title %}ACservicesrls - Pulizie professionali a Roma{% endblock %}</title>
+
+
+  <meta name="description" content="ACservicesrls offre pulizie ordinarie, straordinarie e servizi specializzati per privati, aziende e strutture ricettive a Roma.">
+
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+
+<body>
+
+
+  <header class="header">
+    <div class="container header-inner">
+
+
+      <a href="{{ url_for('home') }}" class="logo">
+        <img
+          src="{{ url_for('static', filename='img/logo.png') }}"
+          alt="Logo ACservicesrls"
+          class="logo-img"
+        >
+      </a>
+
+
+      <nav class="nav">
+        <a href="{{ url_for('home') }}">Home</a>
+        <a href="{{ url_for('servizi') }}">Servizi</a>
+        <a href="{{ url_for('chi_siamo') }}">Chi siamo</a>
+        <a href="{{ url_for('lavora_con_noi') }}">Lavora con noi</a>
+        <a href="{{ url_for('contatti') }}">Contatti</a>
+      </nav>
+
+
+    </div>
+  </header>
+
+
+  <main>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+      {% if messages %}
+        <div class="flash-messages">
+          {% for category, message in messages %}
+            <div class="flash flash-{{ category }}">
+              {{ message }}
+            </div>
+          {% endfor %}
+        </div>
+      {% endif %}
+    {% endwith %}
+
+
+    {% block content %}{% endblock %}
+  </main>
+
+
+  <footer class="footer">
+    <div class="container footer-inner">
+
+
+      <div class="footer-logo-box">
+        <img
+          src="{{ url_for('static', filename='img/logo.png') }}"
+          alt="Logo ACservicesrls"
+          class="footer-logo"
+        >
+        <p>Pulizie professionali a Roma per condomini, uffici e attività.</p>
+      </div>
+
+
+      <div>
+        <h3>Contatti</h3>
+        <p>
+          <a href="tel:+393497825814">349 782 5814</a><br>
+          <a href="mailto:a.coppotelli@icloud.com">a.coppotelli@icloud.com</a>
+        </p>
+      </div>
+
+
+      <div>
+        <h3>Link utili</h3>
+        <p>
+          <a href="{{ url_for('servizi') }}">Servizi</a><br>
+          <a href="{{ url_for('lavora_con_noi') }}">Lavora con noi</a><br>
+          <a href="{{ url_for('contatti') }}">Contatti</a>
+        </p>
+      </div>
+
+
+    </div>
+
+
+    <div class="footer-bottom">
+      <p>© 2026 ACservicesrls. Tutti i diritti riservati.</p>
+    </div>
+  </footer>
+
+
+  {% include "whatsapp_modal.html" %}
+
+</body>
+</html>

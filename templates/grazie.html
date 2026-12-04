@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Grazie - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Grazie!</h1>
+    <p>
+      La tua richiesta è stata inviata correttamente. Ti contatteremo al più
+      presto.
+    </p>
+
+    <a href="{{ url_for('home') }}" class="btn btn-light">
+      Torna alla home
+    </a>
+  </div>
+</section>
+
+{% endblock %}

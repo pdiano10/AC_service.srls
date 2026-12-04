@@ -1,0 +1,113 @@
+{% extends "base.html" %}
+
+{% block title %}
+  ACservicesrls - Pulizie professionali a Roma per condomini, uffici e attività
+{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+  <div class="hero-content">
+    <h1>Pulizie professionali a Roma per condomini, uffici e attività</h1>
+
+    <p>
+      ACservicesrls offre pulizie ordinarie, straordinarie e servizi
+      specializzati per privati, aziende e strutture ricettive.
+    </p>
+  </div>
+</section>
+
+<section class="intro">
+  <div class="container">
+    <h2>La tua azienda di pulizie a Roma</h2>
+
+    <p>
+      ACservicesrls si occupa di pulizie per condomini, uffici, negozi,
+      attività commerciali e strutture ricettive. Offriamo un servizio
+      professionale, puntuale e su misura per ogni esigenza.
+    </p>
+  </div>
+</section>
+
+<section class="services-preview">
+  <div class="container">
+    <h2>I nostri servizi</h2>
+
+    <div class="cards">
+
+      <a href="{{ url_for('pulizie_condomini') }}" class="card service-link">
+        <h3>Pulizie condomini</h3>
+        <p>
+          Pulizia di scale, ingressi, ascensori, cortili, garage e aree comuni.
+        </p>
+      </a>
+
+      <a href="{{ url_for('pulizie_uffici') }}" class="card service-link">
+        <h3>Pulizie uffici</h3>
+        <p>
+          Pulizia ordinaria e straordinaria per uffici, studi professionali
+          e attività commerciali.
+        </p>
+      </a>
+
+      <a href="{{ url_for('pulizie_esterni') }}" class="card service-link">
+        <h3>Pulizie esterne</h3>
+        <p>
+          Pulizia facciate, marciapiedi, cortili e aree esterne.
+        </p>
+      </a>
+
+      <a href="{{ url_for('pulizie_interni') }}" class="card service-link">
+        <h3>Pulizie interne</h3>
+        <p>
+          Pulizia profonda e ordinaria di ambienti residenziali e commerciali.
+        </p>
+      </a>
+
+      <a href="{{ url_for('pannelli_solari') }}" class="card service-link">
+        <h3>Pulizia pannelli solari</h3>
+        <p>
+          Pulizia di pannelli fotovoltaici e solari per mantenere l’efficienza
+          dell’impianto.
+        </p>
+      </a>
+
+      <a href="{{ url_for('vetrate') }}" class="card service-link">
+        <h3>Pulizia vetrate</h3>
+        <p>
+          Pulizia di vetri, vetrate e superfici in vetro per edifici e attività.
+        </p>
+      </a>
+
+      <a href="{{ url_for('sanificazioni') }}" class="card service-link">
+        <h3>Sanificazioni</h3>
+        <p>
+          Sanificazione di ambienti per case, uffici, attività e strutture.
+        </p>
+      </a>
+
+      <a href="{{ url_for('bnb_case_vacanze') }}" class="card service-link">
+        <h3>B&B e case vacanze</h3>
+        <p>
+          Pulizia e preparazione di camere, bagni e aree comuni per strutture
+          ricettive.
+        </p>
+      </a>
+
+    </div>
+
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Hai bisogno di un preventivo?</h2>
+    <p>Compila il modulo online oppure contattaci direttamente.</p>
+
+    <a href="{{ url_for('contatti') }}" class="btn btn-light">
+      Richiedi un preventivo gratuito
+    </a>
+  </div>
+</section>
+
+{% endblock %}

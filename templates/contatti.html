@@ -1,0 +1,135 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Contatti e preventivi - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Contatti e richieste di preventivo</h1>
+    <p>
+      Compila il modulo per ricevere un preventivo gratuito oppure contattaci
+      direttamente per informazioni sui nostri servizi di pulizia a Roma.
+    </p>
+  </div>
+</section>
+
+<section class="contact-section">
+  <div class="container contact-grid">
+
+    <div class="contact-info">
+      <h2>Contattaci</h2>
+      <p>
+        Siamo a tua disposizione per pulizie ordinarie, straordinarie e
+        servizi specializzati per condomini, uffici, attività commerciali
+        e strutture ricettive.
+      </p>
+
+      <div class="contact-card">
+        <h3>Telefono</h3>
+        <a href="tel:+393497825814">349 782 5814</a>
+      </div>
+
+      <div class="contact-card">
+        <h3>Email</h3>
+        <a href="mailto:a.coppotelli@icloud.com">a.coppotelli@icloud.com</a>
+      </div>
+
+      <div class="contact-card">
+        <h3>Area di servizio</h3>
+        <p>Roma e provincia</p>
+      </div>
+
+      <div class="contact-card">
+        <h3>Orari</h3>
+        <p>Lunedì - Sabato<br>08:00 - 19:00</p>
+      </div>
+    </div>
+
+    <div class="contact-form-box">
+      <h2>Richiedi un preventivo gratuito</h2>
+      <p class="form-subtitle">
+        Compila il modulo: ti ricontatteremo al più presto.
+      </p>
+
+      <form method="POST" action="{{ url_for('contatti') }}" class="contact-form">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome e cognome *</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Inserisci nome e cognome"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Telefono *</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="Inserisci il tuo numero"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Inserisci la tua email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="servizio">Servizio richiesto *</label>
+            <select id="servizio" name="servizio" required>
+              <option value="">Seleziona un servizio</option>
+              <option value="Pulizie condomini">Pulizie condomini</option>
+              <option value="Pulizie uffici">Pulizie uffici</option>
+              <option value="Pulizie esterne">Pulizie esterne</option>
+              <option value="Pulizie interne">Pulizie interne</option>
+              <option value="Pulizia pannelli solari">Pulizia pannelli solari</option>
+              <option value="Pulizia vetrate">Pulizia vetrate</option>
+              <option value="Sanificazioni">Sanificazioni</option>
+              <option value="B&B e case vacanze">B&B e case vacanze</option>
+              <option value="Altro servizio">Altro servizio</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="messaggio">Messaggio</label>
+          <textarea
+            id="messaggio"
+            name="messaggio"
+            rows="5"
+            placeholder="Descrivi brevemente la tua esigenza"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Invia richiesta
+        </button>
+
+        <p class="form-note">
+          I campi contrassegnati con * sono obbligatori.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}

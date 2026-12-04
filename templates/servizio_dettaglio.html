@@ -1,0 +1,44 @@
+{% extends "base.html" %}
+
+{% block title %}
+  {{ servizio.titolo }} - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>{{ servizio.titolo }}</h1>
+    <p>{{ servizio.descrizione }}</p>
+  </div>
+</section>
+
+<section class="service-detail">
+  <div class="container">
+
+    {% if immagini %}
+
+      {% for nome_immagine in immagini %}
+        <img
+          src="{{ url_for('static', filename='img/' + nome_immagine) }}"
+          alt="{{ servizio.titolo }}"
+          class="detail-image"
+        >
+      {% endfor %}
+
+    {% endif %}
+
+    <h2>Descrizione del servizio</h2>
+    <p>{{ servizio.testo }}</p>
+
+    <h2>Cosa comprende</h2>
+    <ul class="service-list">
+      {% for punto in servizio.punti %}
+        <li>{{ punto }}</li>
+      {% endfor %}
+    </ul>
+
+  </div>
+</section>
+
+{% endblock %}

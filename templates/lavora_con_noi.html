@@ -1,0 +1,149 @@
+{% extends "base.html" %}
+
+{% block title %}
+  Lavora con noi - ACservicesrls
+{% endblock %}
+
+{% block content %}
+
+<section class="page-hero">
+  <div class="container">
+    <h1>Lavora con noi</h1>
+    <p>
+      ACservicesrls cerca persone affidabili, puntuali e motivate per il suo
+      team di pulizie professionali a Roma e provincia.
+    </p>
+  </div>
+</section>
+
+<section class="job-section">
+  <div class="container job-grid">
+
+    <div class="job-info">
+      <h2>Candidati</h2>
+      <p>
+        Se hai esperienza nel settore delle pulizie, oppure desideri entrare
+        in un ambiente professionale e dinamico, invia la tua candidatura.
+      </p>
+
+      <div class="job-card">
+        <h3>Cosa offriamo</h3>
+        <ul>
+          <li>Contratto regolare</li>
+          <li>Formazione continua</li>
+          <li>Ambiente di lavoro serio</li>
+          <li>Opportunità di crescita</li>
+        </ul>
+      </div>
+
+      <div class="job-card">
+        <h3>Requisiti</h3>
+        <ul>
+          <li>Affidabilità e puntualità</li>
+          <li>Buona presentazione</li>
+          <li>Capacità di lavorare in squadra</li>
+          <li>Preferibile esperienza nel settore</li>
+        </ul>
+      </div>
+
+      <div class="job-card">
+        <h3>Contatti</h3>
+        <p>
+          Telefono: <a href="tel:+393497825814">349 782 5814</a><br>
+          Email: <a href="mailto:a.coppotelli@icloud.com">a.coppotelli@icloud.com</a>
+        </p>
+      </div>
+    </div>
+
+    <div class="job-form-box">
+      <h2>Invia la tua candidatura</h2>
+      <p class="form-subtitle">
+        Compila il modulo: ti contatteremo se il tuo profilo sarà in linea con
+        le nostre esigenze.
+      </p>
+
+      <form method="POST" action="{{ url_for('lavora_con_noi') }}" class="job-form">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="nome">Nome e cognome *</label>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Inserisci nome e cognome"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="telefono">Telefono *</label>
+            <input
+              type="tel"
+              id="telefono"
+              name="telefono"
+              placeholder="Inserisci il tuo numero"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Inserisci la tua email"
+              required
+            >
+          </div>
+
+          <div class="form-group">
+            <label for="citta">Città *</label>
+            <input
+              type="text"
+              id="citta"
+              name="citta"
+              placeholder="Inserisci la tua città"
+              required
+            >
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="esperienza">Esperienza nel settore</label>
+          <select id="esperienza" name="esperienza">
+            <option value="">Seleziona la tua esperienza</option>
+            <option value="Nessuna esperienza">Nessuna esperienza</option>
+            <option value="Meno di 1 anno">Meno di 1 anno</option>
+            <option value="Da 1 a 3 anni">Da 1 a 3 anni</option>
+            <option value="Oltre 3 anni">Oltre 3 anni</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="messaggio">Messaggio</label>
+          <textarea
+            id="messaggio"
+            name="messaggio"
+            rows="5"
+            placeholder="Raccontaci brevemente la tua esperienza e la tua disponibilità"></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-full">
+          Invia candidatura
+        </button>
+
+        <p class="form-note">
+          I campi contrassegnati con * sono obbligatori.
+        </p>
+
+      </form>
+    </div>
+
+  </div>
+</section>
+
+{% endblock %}
